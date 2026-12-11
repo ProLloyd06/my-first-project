@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md p-5">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-blue-600">
+                MyPortfolio
+            </h1>
+
+            <div class="space-x-5 hidden md:block">
+                <a href="#home" class="hover:text-blue-600">Home</a>
+                <a href="#about" class="hover:text-blue-600">About</a>
+                <a href="#skills" class="hover:text-blue-600">Skills</a>
+                <a href="#projects" class="hover:text-blue-600">Projects</a>
+                <a href="#contact" class="hover:text-blue-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="max-w-6xl mx-auto px-6 py-20">
+        <div class="flex flex-col-reverse md:flex-row items-center justify-between gap-10">
+
+            <div class="text-center md:text-left">
+                <p class="text-blue-600 font-semibold mb-3">
+                    HELLO, WELCOME TO MY PORTFOLIO!
+                </p>
+
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                    Hi, I'm <span class="text-blue-600">John Lloyd N. De Pedro</span>
+                </h2>
+
+                <h3 class="text-xl text-gray-600 mb-5">
+                    Computer Science Student
+                </h3>
+
+                <p class="text-gray-600 max-w-lg mb-7">
+                    I am a passionate student who enjoys technology,
+                    designing websites, and learning new things.
+                    I want to improve my skills and create useful
+                    projects through technology.
+                </p>
+
+                <a href="#about"
+                   class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">
+                    Learn More About Me
+                </a>
+            </div>
+
+            <!-- Profile Picture -->
+            <div>
+                <img src="pfp.jpg"
+                     alt="My Profile Picture"
+                     class="w-64 h-64 md:w-80 md:h-80 object-cover rounded-full border-8 border-white shadow-xl">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="bg-white py-16 px-6">
+        <div class="max-w-5xl mx-auto text-center">
+
+            <h2 class="text-3xl font-bold mb-6">
+                About Me
+            </h2>
+
+            <p class="text-gray-600 leading-8 max-w-3xl mx-auto">
+                I am a Computer Science student who is interested
+                in technology, programming, and web development.
+                I enjoy exploring new ideas, solving problems,
+                and improving my knowledge. My goal is to become
+                a skilled developer and use my abilities to create
+                something meaningful and helpful to others.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-16 px-6">
+        <div class="max-w-5xl mx-auto">
+
+            <h2 class="text-3xl font-bold text-center mb-10">
+                What I Can Do
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <div class="bg-white p-7 rounded-xl shadow text-center">
+                    <h3 class="text-xl font-bold text-blue-600 mb-3">
+                        HTML
+                    </h3>
+                    <p class="text-gray-600">
+                        Creating the structure and content of websites.
+                    </p>
+                </div>
+
+                <div class="bg-white p-7 rounded-xl shadow text-center">
+                    <h3 class="text-xl font-bold text-blue-600 mb-3">
+                        CSS
+                    </h3>
+                    <p class="text-gray-600">
+                        Designing attractive and organized web pages.
+                    </p>
+                </div>
+
+                <div class="bg-white p-7 rounded-xl shadow text-center">
+                    <h3 class="text-xl font-bold text-blue-600 mb-3">
+                        Microsoft Office
+                    </h3>
+                    <p class="text-gray-600">
+                        Creating Documents, manage data, and design presentations.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="bg-white py-16 px-6">
+        <div class="max-w-5xl mx-auto">
+
+            <h2 class="text-3xl font-bold text-center mb-10">
+                My Projects
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <div class="bg-gray-100 rounded-xl p-6 shadow">
+                    <img src="https://placehold.co/600x300/e2e8f0/334155?text=Website+Project"
+                         alt="Website Project"
+                         class="w-full rounded-lg mb-4">
+
+                    <h3 class="text-xl font-bold mb-2">
+                        Personal Website
+                    </h3>
+
+                    <p class="text-gray-600">
+                        A simple website created using HTML and
+                         CSS to showcase my personal information.
+                    </p>
+                </div>
+
+                <div class="bg-gray-100 rounded-xl p-6 shadow">
+                    <img src="https://placehold.co/600x300/dbeafe/1e40af?text=Python+Project"
+                         alt="Python Project"
+                         class="w-full rounded-lg mb-4">
+
+                    <h3 class="text-xl font-bold mb-2">
+                        Microsoft Office Project
+                    </h3>
+
+                    <p class="text-gray-600">
+                        A beginner programming project that uses
+                        Python to perform basic calculations and processing.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Personal Values -->
+    <section class="py-16 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+
+            <h2 class="text-3xl font-bold mb-6">
+                What I Care About
+            </h2>
+
+            <p class="text-gray-600 leading-8">
+                I believe in hard work, honesty, creativity,
+                and continuous learning. I value my family,
+                education, and personal growth. I also believe
+                that technology should be used to make life
+                easier and help other people.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="bg-blue-600 text-white py-16 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+
+            <h2 class="text-3xl font-bold mb-5">
+                Get In Touch
+            </h2>
+
+            <p class="mb-6">
+                Feel free to contact me for questions,
+                collaboration, or opportunities.
+            </p>
+
+            <p class="mb-3">
+                Email: yourname@email.com
+            </p>
+
+            <p class="mb-3">
+                Facebook: Your Facebook Name
+            </p>
+
+            <p>
+                Location: Philippines
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white text-center p-5">
+        <p>
+            © 2026 My Personal Portfolio. All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
